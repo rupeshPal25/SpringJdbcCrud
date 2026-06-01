@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.war
+*.log
+.settings/
+.classpath
+.project
+*.iml
+/apache-tomcat-9.0.100/
